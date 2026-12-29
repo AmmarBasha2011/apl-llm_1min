@@ -1,3 +1,5 @@
+Last updated: 2026-12-27
+
 # مكتبة llm_1min للغة APL
 
 مكتبة llm_1min للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `llm_1min`.
